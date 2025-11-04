@@ -1,0 +1,1 @@
+Magia infused creatures commonly called Hybrids or Half-Folk.

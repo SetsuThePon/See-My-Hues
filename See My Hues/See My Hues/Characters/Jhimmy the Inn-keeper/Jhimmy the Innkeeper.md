@@ -1,0 +1,1 @@
+ Jhimmy (Jeeheemee), also called Jimmy, Jim or the Tree Hugger by the local community is a timid and fearful woman in seemingly her 

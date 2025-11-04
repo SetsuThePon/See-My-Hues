@@ -1,0 +1,2 @@
+Bird demons, properly called Malae Cephalo avis \<bird-headed demon>, are artifically created group of creatures that can be easily destinguished by their atrophied wings, long, sometimes considered uncanny fingers, and, of course, head of a bird of pray.
+They tend, with exceptions, be solidary creatures, meeting only for their brooding season.

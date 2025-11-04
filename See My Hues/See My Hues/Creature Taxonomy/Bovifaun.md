@@ -1,0 +1,1 @@
+Sometimes also called Minotaurs, They are a somewhat demonic race, which results in their more animalistic features from time to time.
